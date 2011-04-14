@@ -15,6 +15,7 @@
 [RUNNING] Ajustar el nombre de la tabla en un instance initializer (no Constructor).
 
 [PENDING] Crear los siguientes métodos en la clase Entity para realizar el mapeo relacional:
+
           * HasMany
 
           * HasOne
