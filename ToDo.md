@@ -18,11 +18,11 @@
 
           * HasMany
 
-          * HasOne
+           * HasOne
 
-          * BelongsTo
+           * BelongsTo
 
-          * ComposedOf
+           * ComposedOf
 
 [PENDING] Agregar soporte a Loggers (Logger/Log4J)
 
